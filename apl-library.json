@@ -1,20 +1,20 @@
 {
-  "name": "call_center_tools",
-  "package": "call-center-tools",
-  "version": "1.0.0",
-  "title": "مكتبة call_center_tools — مكتبة call_center_tools للغة APL للغة APL",
-  "description": "مكتبة call_center_tools للغة APL. كلمات عربية للغة APL تلف حزمة call_center_tools.",
-  "entry": "call_center_tools_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "call-center-tools"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "call_center_tools"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-call_center_tools"
+ "name": "call_center_tools",
+ "package": "call-center-tools",
+ "version": "1.0.0",
+ "title": "مكتبة call_center_tools للغة APL",
+ "description": "مكتبة call_center_tools للغة APL. كلمات عربية للغة APL تلف حزمة call_center_tools.",
+ "entry": "call_center_tools_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "call-center-tools"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "call_center_tools"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-call_center_tools"
 }
