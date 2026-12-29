@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة call_center_tools للغة APL
 
 مكتبة call_center_tools للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `call_center_tools`.
